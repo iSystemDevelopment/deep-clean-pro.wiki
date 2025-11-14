@@ -1,297 +1,373 @@
-# 🚀 Installation Guide
+# 🌐 **Deep Clean Pro – Official Wiki**
 
+### *Everything you need to know — Installation, Usage, Profiles, Tools, Troubleshooting*
 
------
+Welcome to the Deep Clean Pro Wiki!
+This documentation is designed to be clear, modern, and easy to navigate for:
 
-## ✅ System Requirements
+* Beginners
+* Power users
+* Technicians
+* Enterprise environments
 
-### Minimum Requirements
+---
 
-  - ✅ **Windows 10** (version 1607+) or **Windows 11**
-  - ✅ **PowerShell 5.1** or higher
-  - ✅ **Administrator access**
-  - ✅ **1 GB free disk space**
-  - ✅ **Internet connection** (for updates)
+# 📌 **Index**
 
-### How to Check Your System
+1. [[System Requirements](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#system-requirements)](#system-requirements)
+2. [[Installation Methods](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#installation-methods)](#installation-methods)
+3. [[Profiles Explained](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#profiles-explained)](#profiles-explained)
+4. [[OneDrive Liberator](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#onedrive-liberator)](#onedrive-liberator)
+5. [[Deep Clean Pro Modes](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#deep-clean-pro-modes)](#deep-clean-pro-modes)
+6. [[Troubleshooting Guide](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#troubleshooting-guide)](#troubleshooting-guide)
+7. [[Validation & Logs](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#validation--logs)](#validation--logs)
+8. [[Enterprise Deployment](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#enterprise-deployment)](#enterprise-deployment)
+9. [[FAQ](https://chatgpt.com/c/6917275a-1528-8330-bebe-702148f1d05d?window_style=main_view#faq)](#faq)
 
-#### Check Windows Version
+---
+
+# 📋 **System Requirements**
+
+### ✔ Minimum
+
+* Windows 10 version 1607+
+* Windows 11 (all versions)
+* PowerShell 5.1+
+* Administrator access
+* Internet connection
+* 1GB free storage (for backups & logs)
+
+### 🔧 Check Your System
+
+Windows version:
 
 ```powershell
 winver
 ```
 
-You need version 1607 or higher.
-
-#### Check PowerShell Version
+PowerShell version:
 
 ```powershell
 $PSVersionTable.PSVersion
 ```
 
-You need version 5.1 or higher.
+---
 
------
+# ⚙️ **Installation Methods**
 
-## 🎯 Installation Methods
+Deep Clean Pro can be installed or executed in several ways.
 
-### Method 1: One-Click Install (EASIEST\!)
+---
 
-Perfect for beginners - just one command\!
+## ⭐ **Method 1 — One-Click Install (Easiest!)**
 
-#### Step-by-Step:
-
-1.  **Open PowerShell as Administrator**
-
-      - Press `Windows + X`
-      - Click "Windows PowerShell (Admin)"
-      - Click "Yes" when asked
-
-2.  **Copy this command:**
-
-<!-- end list -->
+1. Open **PowerShell as Administrator**
+2. Run:
 
 ```powershell
-irm 'https://gist.githubusercontent.com/Dr-Diodac/25787f26b3506573bd4df4c42d1ffce7/raw/DeepCleanPro-Launcher.ps1' | iex
+irm 'https://raw.githubusercontent.com/iSystemDevelopment/deep-clean-pro/main/DeepCleanPro.ps1' | iex
 ```
 
-3.  **Paste** (Right-click in PowerShell)
+✔ No downloads
+✔ Runs instantly
+✔ Most recommended
 
-4.  **Press Enter**
+---
 
-5.  **Done\!** Deep Clean Pro is now running\!
+## 🖥️ **Method 2 — Desktop Shortcut Pack (Beginner Friendly)**
 
-\<div align="center"\>
+Download:
+👉 [https://github.com/iSystemDevelopment/deep-clean-pro/releases/latest/download/DeepClean-Shortcuts.zip](https://github.com/iSystemDevelopment/deep-clean-pro/releases/latest/download/DeepClean-Shortcuts.zip)
 
-\</div\>
+Includes shortcuts:
 
------
+* 🚀 Quick Fix
+* 🎮 Gaming
+* 💻 Development
+* 🎵 Music
+* 📹 Video
+* 💼 Office
+* 🧪 Test Mode
+* 🔥 Full Optimization
+* ☁️ OneDrive Liberator
 
-### Method 2: Download Ready-Made Shortcuts
+Install:
 
-Don't like command lines? Use our shortcuts\!
+1. Extract ZIP
+2. Run **Install-Shortcuts.bat**
+3. Icons appear on your Desktop
+4. Double-click to run
 
-#### Available Shortcuts:
+Shortcuts auto-run as admin and load the correct profile.
 
-| Shortcut | Description | Time |
-|----------|------------|------|
-| 🚀 **Quick-Fix.bat** | Basic optimization | 5 min |
-| 🎮 **Gaming-Mode.bat** | Gaming optimization | 10 min |
-| 💻 **Dev-Mode.bat** | Developer setup | 10 min |
-| 🎵 **Music-Mode.bat** | Audio optimization | 10 min |
-| 🧪 **Test-Mode.bat** | Preview changes | 2 min |
+---
 
-#### How to Use:
+## 🧩 **Method 3 — Git Clone (Advanced Users)**
 
-1.  [Download shortcuts pack](https://github.com/Dr-Diodac/deep-clean-pro/releases)
-2.  Extract the ZIP file
-3.  Right-click → "Run as administrator"
-4.  Follow on-screen instructions
-
------
-
-### Method 3: Git Clone (Advanced)
-
-For developers who want the full repository.
-
-```bash
-# Clone the repository
-git clone https://github.com/Dr-Diodac/deep-clean-pro.git
-
-# Navigate to directory
+```powershell
+git clone https://github.com/iSystemDevelopment/deep-clean-pro.git
 cd deep-clean-pro
+.\DEPLOY.ps1 -CreateShortcuts -CreateScheduledTask
+```
 
-# Run deployment
-.\DEPLOY.ps1
+---
 
-# Or run directly
+## 📦 **Method 4 — Manual Download**
+
+1. Download release ZIP
+2. Extract to `C:\DeepCleanPro`
+3. Run:
+
+```powershell
+.\DeepCleanPro.ps1
+```
+
+---
+
+# 🎛️ **Profiles Explained**
+
+Deep Clean Pro includes workload-optimized profiles.
+
+### 🎮 Gaming Profile
+
+```powershell
 .\DeepCleanPro.ps1 -Profile Gaming
 ```
 
-#### Benefits:
+* Disable Game Bar / DVR
+* GPU mode tuned
+* Reduced input latency
+* Power plan: High Performance
 
-  - ✅ Full source code
-  - ✅ Can modify and customize
-  - ✅ Easy updates with `git pull`
-  - ✅ Run tests locally
-
------
-
-### Method 4: Manual Download
-
-1.  Go to [Releases Page](https://github.com/Dr-Diodac/deep-clean-pro/releases)
-2.  Download `DeepCleanPro-v2.2.0.zip`
-3.  Extract to `C:\DeepCleanPro`
-4.  Run `DEPLOY.ps1` as Administrator
-
------
-
-## 🎮 First Run
-
-### Choose Your Profile
-
-After installation, choose the right profile for your needs:
+### 💻 Development Profile
 
 ```powershell
-# For gaming PCs (FPS boost)
-.\DeepCleanPro.ps1 -Profile Gaming
-
-# For development (IDE optimization)
 .\DeepCleanPro.ps1 -Profile Development
+```
 
-# For music production (low latency)
+* Long paths enabled
+* Developer Mode
+* Defender exclusions for dev folders
+* Faster project indexing
+
+### 🎵 Music Production
+
+```powershell
 .\DeepCleanPro.ps1 -Profile Music
+```
 
-# For video editing (rendering)
+* Disable system sounds
+* Reduce DPC latency
+* Audio enhancement off
+* USB/audio stability tweaks
+
+### 📹 Video Editing
+
+```powershell
 .\DeepCleanPro.ps1 -Profile Video
+```
 
-# For office work (balanced)
+* Increase GPU render timeout
+* Optimize disk caching
+* Improve RAM use
+
+### 💼 Office Profile
+
+```powershell
 .\DeepCleanPro.ps1 -Profile Office
+```
 
-# Test mode (preview only)
+* Balanced performance
+* Battery/power optimization
+* Fast startup
+
+### 🚀 Quick Mode (Fast)
+
+```powershell
+.\DeepCleanPro.ps1 -QuickMode
+```
+
+### 🔥 Full Optimization (Deep Clean)
+
+```powershell
+.\DeepCleanPro.ps1
+```
+
+---
+
+# ☁️ **OneDrive Liberator**
+
+**Deep Clean Pro includes a complete OneDrive removal tool.**
+
+Run via shortcut or:
+
+```powershell
+.\OneDriveNuke.ps1
+```
+
+### What It Does:
+
+✔ Moves your OneDrive files to local storage
+✔ Restores Desktop/Documents/Pictures locations
+✔ Uninstalls OneDrive
+✔ Deletes OneDrive leftovers
+✔ Removes from File Explorer
+✔ Prevents OneDrive from reinstalling
+✔ Prompts for restart
+
+Files are backed up to:
+
+```
+C:\Users\<You>\Documents\OneDrive-Backup-YYYY-MM-DD
+```
+
+---
+
+# ⚙️ **Deep Clean Pro Modes**
+
+### 🧪 Test Mode
+
+Safe preview:
+
+```powershell
 .\DeepCleanPro.ps1 -WhatIf
 ```
 
-### What Happens During Installation?
+### ✔ Quick Fix
 
-1.  **System Check** - Verifies compatibility
-2.  **Backup Creation** - Saves current settings
-3.  **Optimization** - Applies selected profile
-4.  **Cleanup** - Removes junk files
-5.  **Report** - Shows what was done
+5-minute cleanup:
 
------
+```powershell
+.\DeepCleanPro.ps1 -QuickMode
+```
 
-## 🔧 Post-Installation
+### ✔ Full Optimization
 
-### Verify Installation
+All modules (recommended monthly):
 
-Run validation script:
+```powershell
+.\DeepCleanPro.ps1
+```
+
+### ✔ Windows Update Maintenance
+
+(NEW in v2.2+)
+
+```powershell
+.\DeepCleanPro.ps1 -RunWindowsUpdates
+```
+
+---
+
+# 🛠️ **Troubleshooting Guide**
+
+### ❗ Error: “Running scripts is disabled”
+
+Fix:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
+```
+
+### ❗ Error: “Access denied”
+
+Run PowerShell **as Administrator**.
+
+### ❗ No internet
+
+Ensure GitHub.com isn't blocked by:
+
+* Firewall
+* VPN
+* Corporate policy
+
+### ❗ PowerShell closes instantly
+
+Run from:
+
+* Existing PowerShell window
+* Desktop shortcut pack
+
+---
+
+# 📑 **Validation & Logs**
+
+### Logs
+
+```
+C:\DeepCleanPro\Logs
+```
+
+### Backups
+
+```
+C:\DeepCleanPro\Backups
+```
+
+### Validate installation
 
 ```powershell
 C:\DeepCleanPro\Scripts\VALIDATE.ps1
 ```
 
-Expected output:
+---
 
-```
-✅ Administrator privileges confirmed
-✅ PowerShell 5.1+ Compatible
-✅ Environment variable support working
-✅ Execution policy compatible
-✅ All checks passed!
-```
+# 🏢 **Enterprise Deployment**
 
-### Create Desktop Shortcuts
+### ✔ GPO Startup Script
 
 ```powershell
-C:\DeepCleanPro\Scripts\CreateDesktopShortcuts.ps1
+if (Test-NetConnection github.com -Port 443 -Quiet) {
+    Start-Process powershell.exe -WindowStyle Hidden -ArgumentList "-ExecutionPolicy Bypass -Command `"irm 'https://raw.githubusercontent.com/iSystemDevelopment/deep-clean-pro/main/DeepCleanPro.ps1' | iex`""
+}
 ```
 
-### Schedule Weekly Maintenance
+### ✔ SCCM / Intune
+
+```xml
+powershell.exe -ExecutionPolicy Bypass -File DeepCleanPro.ps1 -Profile Office -QuickMode
+```
+
+### ✔ Domain-Wide Execution
 
 ```powershell
-.\DeepCleanPro.ps1 -CreateScheduledTask
+$pcs = Get-ADComputer -Filter * | Select -ExpandProperty Name
+Invoke-Command -ComputerName $pcs -ScriptBlock {
+    & "C:\DeepCleanPro\DeepCleanPro.ps1" -Profile Office -QuickMode
+}
 ```
 
------
+---
 
-## ❌ Troubleshooting
+# ❓ **FAQ**
 
-### Common Issues & Fixes
+### Is Deep Clean Pro free?
 
-#### "Cannot run scripts" Error
+**Yes. Forever.**
+No ads, no paywall, no “Pro” version.
 
-**Problem:** Execution policy blocking scripts
+### Can it break my system?
 
-**Solution:**
+It’s designed with:
 
-```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
-```
+* Backups
+* WhatIf mode
+* Temporary staging
+* Safety checks
 
------
+No risky operations are run without confirmation.
 
-#### "Access Denied" Error
+### Does it send data anywhere?
 
-**Problem:** Not running as Administrator
+**No.**
+Deep Clean Pro has **zero telemetry**.
 
-**Solution:**
+### How often should I run it?
 
-1.  Right-click PowerShell
-2.  Select "Run as administrator"
-3.  Try again
+* Quick Fix: weekly
+* Full Optimization: monthly
 
------
+---
 
-#### "Command not recognized"
+# 🎉 Done!
 
-**Problem:** Old PowerShell version
-
-**Solution:**
-
-```powershell
-# Update PowerShell
-winget install Microsoft.PowerShell
-
-# Or download manually
-# https://github.com/PowerShell/PowerShell/releases
-```
-
------
-
-#### "Internet connection required"
-
-**Problem:** Can't reach GitHub
-
-**Solution:**
-
-1.  Check internet connection
-2.  Check firewall settings
-3.  Try manual download method
-
------
-
-## 📊 Installation Success Checklist
-
-After installation, verify:
-
-  - [ ] Deep Clean Pro runs without errors
-  - [ ] Desktop shortcuts created
-  - [ ] Test mode works (`-WhatIf`)
-  - [ ] Backup folder exists (`C:\DeepCleanPro\Backups`)
-  - [ ] Log file created (`C:\DeepCleanPro\Logs`)
-
------
-
-## 🚀 Next Steps
-
-1.  **Run Test Mode** - See what will change
-
-    ```powershell
-    .\DeepCleanPro.ps1 -WhatIf
-    ```
-
-2.  **Choose Your Profile** - Gaming? Dev? Music?
-
-    ```powershell
-    .\DeepCleanPro.ps1 -Profile [YourChoice]
-    ```
-
-3.  **Quick Optimization** - Fast 5-minute cleanup
-
-    ```powershell
-    .\DeepCleanPro.ps1 -QuickMode
-    ```
-
------
-
-## 🆘 Need Help?
-
-  - 📖 **[Beginners Guide](https://www.google.com/search?q=Beginners-Guide)** - Step-by-step with pictures
-  - 💬 **[Discussions](https://github.com/Dr-Diodac/deep-clean-pro/discussions)** - Ask questions
-  - 🐛 **[Report Issues](https://github.com/Dr-Diodac/deep-clean-pro/issues)** - Bug reports
-
------
-
-## "I stopped the bloat!" - Dr. Diodac, 2025 😄
