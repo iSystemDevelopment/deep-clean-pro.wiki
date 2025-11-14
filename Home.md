@@ -294,5 +294,4 @@ After installation, verify:
 
 -----
 
-**[← Back to Home](https://www.google.com/search?q=Home)** | **[Next: First Run →](https://www.google.com/search?q=First-Run)**
-
+# "I stopped the bloat!" - Dr. Diodac, 2024 😄
