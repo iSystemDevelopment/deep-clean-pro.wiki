@@ -294,4 +294,4 @@ After installation, verify:
 
 -----
 
-# "I stopped the bloat!" - Dr. Diodac, 2024 😄
+## "I stopped the bloat!" - Dr. Diodac, 2025 😄
